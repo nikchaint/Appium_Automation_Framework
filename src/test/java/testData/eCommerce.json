@@ -1,0 +1,12 @@
+[
+  {
+    "name" : "TestUser1",
+    "gender" : "female",
+    "country" : "Australia"
+  },
+  {
+    "name" : "TestUser2",
+    "gender" : "male",
+    "country" : "Australia"
+  }
+]
